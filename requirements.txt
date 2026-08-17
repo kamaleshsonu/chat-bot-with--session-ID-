@@ -1,0 +1,13 @@
+ipykernel
+ipykernel
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+
+
+
+
+#uv add -r requirements.txt 
+#streamlit run serve.py 
+#python -m streamlit run serve.py
